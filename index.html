@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="在 Windows 电脑上只读查看青禾记账 Android 账本，按分类和标签筛选账单，查看收支趋势。下载需要私有仓库访问权限。">
+<meta name="description" content="在 Windows 电脑上只读查看青禾记账 Android 账本，按分类和标签筛选账单，查看收支趋势。下载 Windows x64 安装版或便携版，查看连接与校验步骤。">
 <title>青禾记账电脑版 · Windows 版下载</title>
 <link rel="icon" href="qinghe.png">
 <style>
@@ -69,7 +69,7 @@ header a{font-size:14px}
 <a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/download/v1.0.0/Qinghe-Ledger-Desktop-1.0.0-win-x64-setup.exe">下载安装版 ↓</a>
 <a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/download/v1.0.0/Qinghe-Ledger-Desktop-1.0.0-win-x64-portable.zip">便携版 ZIP ↓</a>
 </div>
-<p class="access">下载需登录有此私有仓库读取权限的 GitHub 账号。<br>程序尚未签名，请先<a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/download/v1.0.0/SHA256SUMS.txt">下载 SHA-256 清单</a>核对文件。</p>
+<p class="access">安装版和便携版均自带 .NET 运行时，任选其一即可。<br>程序尚未签名，请先<a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/download/v1.0.0/SHA256SUMS.txt">下载 SHA-256 清单</a>核对文件。</p>
 </div>
 <figure>
 <div class="row"><small>本月结余</small><small>示例数据 · 只读</small></div>
@@ -96,9 +96,9 @@ header a{font-size:14px}
 <details><summary>如何选择版本并校验下载文件？</summary>
 <p>安装版为当前 Windows 用户安装。便携版请完整解压，双击「青禾记账电脑版.exe」。两者均自带运行时，共用当前用户的身份与配对记录。安装包要求 Windows 10 1809 或更新版本。</p>
 <p>在下载目录打开 PowerShell，运行 <code>Get-FileHash -Algorithm SHA256 .\Qinghe-Ledger-Desktop-1.0.0-win-x64-*</code>，将结果与清单中对应文件的值逐一比对。若不一致，请勿运行。</p>
-<p>链接显示 404 时，请检查登录账号及仓库访问权限。</p>
+<p>便携版请先校验 ZIP 文件，再解压运行。若校验值不一致，请重新下载并核对。</p>
 </details>
 </main>
-<footer>青禾记账电脑版 · v1.0.0<a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/tag/v1.0.0">查看发布说明（需授权） ↗</a></footer>
+<footer>青禾记账电脑版 · v1.0.0<a href="https://github.com/fengshaw1/Qinghe-Ledger-Desktop/releases/tag/v1.0.0">查看发布说明 ↗</a></footer>
 </body>
 </html>
