@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Qinghe.Core/Qinghe.Core.csproj" />
+    <Project Path="src/Qinghe.Desktop/Qinghe.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Qinghe.Tests/Qinghe.Tests.csproj" />
+    <Project Path="tests/Qinghe.VisualTests/Qinghe.VisualTests.csproj" />
+  </Folder>
+</Solution>

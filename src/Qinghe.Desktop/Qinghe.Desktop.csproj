@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Qinghe.Desktop</RootNamespace>
+    <AssemblyName>Qinghe.Desktop</AssemblyName>
+    <Product>青禾记账</Product>
+    <Description>青禾记账 · 电脑版</Description>
+    <Company>青禾记账</Company>
+    <ApplicationIcon>Assets\Qinghe.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>Qinghe.Desktop.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+    <Using Include="System.IO" />
+    <ProjectReference Include="..\Qinghe.Core\Qinghe.Core.csproj" />
+    <PackageReference Include="QRCoder" Version="1.10.0" />
+    <Resource Include="Assets\Qinghe.ico" />
+    <InternalsVisibleTo Include="Qinghe.VisualTests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><UseWPF>true</UseWPF><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\SampleLedger.cs" Link="SampleLedger.cs" />
+    <Compile Include="..\Qinghe.Tests\TestPhone.cs" Link="TestPhone.cs" />
+    <ProjectReference Include="..\..\src\Qinghe.Desktop\Qinghe.Desktop.csproj" />
+  </ItemGroup>
+</Project>

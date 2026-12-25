@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\SampleLedger.cs" Link="SampleLedger.cs" />
+    <None Include="..\phone.cjs" Link="phone.cjs" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="..\..\src\Qinghe.Core\Qinghe.Core.csproj" />
+  </ItemGroup>
+</Project>
